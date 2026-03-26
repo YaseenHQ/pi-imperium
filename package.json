@@ -1,0 +1,40 @@
+{
+  "name": "pi-imperium",
+  "version": "1.0.0",
+  "description": "A personal pi (π) package: constants, geometry helpers, and series approximations",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint \"src/**/*.ts\"",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YaseenHQ/pi-imperium.git"
+  },
+  "keywords": ["pi", "math", "geometry", "circle"],
+  "author": "YaseenHQ",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/YaseenHQ/pi-imperium/issues"
+  },
+  "homepage": "https://github.com/YaseenHQ/pi-imperium#readme",
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "roots": ["<rootDir>/src/tests"]
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.5.0",
+    "@typescript-eslint/eslint-plugin": "^8.57.2",
+    "@typescript-eslint/parser": "^8.57.2",
+    "eslint": "^10.1.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.9.3"
+  }
+}
